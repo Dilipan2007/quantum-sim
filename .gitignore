@@ -1,0 +1,19 @@
+# Environment
+.venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Outputs and big data
+results/
+*.npy
+*.npz
+*.h5
+*.pkl
+
+# OS/editor
+.DS_Store
+.vscode/
